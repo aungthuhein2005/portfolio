@@ -148,6 +148,131 @@
   opacity: 0.9;
 }
 
+.research-band {
+  background: var(--dark);
+  color: var(--paper);
+}
+
+.research-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 8.5rem 0;
+}
+
+.research-head {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 5rem;
+  align-items: end;
+  padding-bottom: 4.5rem;
+  border-bottom: 1px solid #52574f;
+}
+
+.research-head h2 {
+  margin: 1rem 0 0;
+  font-size: clamp(2.6rem, 4.4vw, 4.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.055em;
+}
+
+.research-head > p {
+  margin: 0;
+  color: #b8bbb4;
+}
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.research-card {
+  min-width: 0;
+  padding: 3rem 3rem 3.25rem 0;
+  border-bottom: 1px solid #52574f;
+}
+
+.research-card:nth-child(even) {
+  padding-right: 0;
+  padding-left: 3rem;
+  border-left: 1px solid #52574f;
+}
+
+.research-type {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.research-type span {
+  padding: 0.35rem 0.55rem;
+  border: 1px solid #666b63;
+  color: var(--lime);
+  font: 500 0.875rem "DM Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.research-card h3 {
+  margin: 1.5rem 0 1rem;
+  font-size: clamp(1.8rem, 2.8vw, 2.7rem);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+
+.research-card > p:not(.research-note) {
+  max-width: 34rem;
+  color: #c6c8c2;
+}
+
+.research-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 2rem 0 1.5rem;
+}
+
+.research-metrics div {
+  display: flex;
+  flex-direction: column;
+  padding-top: 0.8rem;
+  border-top: 1px solid #62675f;
+}
+
+.research-metrics strong {
+  color: var(--lime);
+  font-size: 1.8rem;
+  line-height: 1.2;
+}
+
+.research-metrics span,
+.research-note {
+  color: #9fa39b;
+  font: 0.875rem/1.55 "DM Mono", monospace;
+}
+
+.research-note {
+  min-height: 2.3rem;
+  margin-bottom: 1.5rem;
+}
+
+.research-link {
+  display: inline-block;
+  padding-bottom: 0.2rem;
+  border-bottom: 1px solid var(--lime);
+  color: var(--paper);
+  font: 500 0.875rem "DM Mono", monospace;
+}
+
+.research-link:hover {
+  color: var(--lime);
+}
+
+@media (max-width: 1280px) {
+  .research-inner {
+    margin-inline: 24px;
+  }
+}
+
 @media (max-width: 800px) {
   .small-grid,
   .app-grid {
@@ -161,5 +286,25 @@
   .app-thumb {
     height: auto;
     aspect-ratio: 16 / 10;
+  }
+
+  .research-inner {
+    padding: 6rem 0;
+  }
+
+  .research-head,
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .research-head {
+    gap: 1.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .research-card,
+  .research-card:nth-child(even) {
+    padding: 2.5rem 0;
+    border-left: 0;
   }
 }
