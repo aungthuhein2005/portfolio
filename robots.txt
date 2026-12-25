@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio-theta-ten-63.vercel.app/sitemap.xml
+Sitemap: https://aungthuhein.vercel.app/sitemap.xml
