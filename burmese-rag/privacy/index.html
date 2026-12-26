@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#025f56" />
+    <title>Privacy Policy · Burmese RAG</title>
+    <meta name="description" content="Privacy Policy for Burmese RAG. Documents stay on your iPhone; no accounts, no developer servers, no analytics, no tracking." />
+    <link rel="stylesheet" href="/burmese-rag/style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site">
+        <a class="brand" href="/burmese-rag"><span class="mark" aria-hidden="true"></span>Burmese RAG</a>
+        <nav>
+          <a href="/burmese-rag">Home</a>
+          <a href="/burmese-rag/privacy" aria-current="page">Privacy Policy</a>
+          <a href="/burmese-rag/support">Support</a>
+        </nav>
+      </header>
+      <main>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated December 26, 2026</p>
+        <p>
+          This Privacy Policy describes how <strong>Burmese RAG</strong>
+          (bundle ID <code>com.aungthuhein.burmeserag</code>), an iPhone app by
+          Aung Thu Hein, handles information. Burmese RAG lets you ask
+          questions about documents you add to the app.
+        </p>
+
+        <h2>Summary</h2>
+        <ul>
+          <li>Your documents are stored only on your iPhone.</li>
+          <li>API keys are stored in the iOS Keychain on your iPhone and are never sent to the developer.</li>
+          <li>In online mode, your question and the matching passages are sent directly to the AI provider <em>you</em> choose, only after you allow it.</li>
+          <li>In offline mode (“On this iPhone”), questions and documents never leave your iPhone.</li>
+          <li>No developer servers, no user accounts, no analytics, no advertising and no tracking.</li>
+        </ul>
+
+        <h2>Documents stored on your iPhone</h2>
+        <p>
+          When you import a PDF, text, Markdown or web page (HTML) file, or tap
+          <strong>Try a sample</strong>, the app extracts the text, splits it
+          into passages and saves it in the app’s private storage on your
+          iPhone (protected by iOS data protection). The search index is built
+          on your iPhone from that text using keyword search. Your documents,
+          their text and the search results stay on your device. The developer
+          has no server and cannot see them.
+        </p>
+        <p>
+          Questions and answers shown in the Ask tab are kept in memory only
+          while the app is running; they are not saved by the app.
+        </p>
+
+        <h2>API keys</h2>
+        <p>
+          If you use online mode, you enter your own API key from your AI
+          provider. The key is stored securely in the iOS Keychain on your
+          iPhone (accessible only while the device is unlocked, and kept on
+          this device). It is used only to authenticate requests from the app
+          to the provider you selected, and it is sent only to that provider
+          over an encrypted HTTPS connection. API keys are never sent to the
+          developer.
+        </p>
+
+        <h2>Online mode (your own API key)</h2>
+        <p>
+          Online mode is optional and uses an AI service that you choose and
+          pay for yourself. The app supports:
+        </p>
+        <ul>
+          <li><strong>OpenAI</strong> (<code>api.openai.com</code>)</li>
+          <li><strong>Google Gemini</strong> (<code>generativelanguage.googleapis.com</code>)</li>
+          <li><strong>OpenRouter</strong> (<code>openrouter.ai</code>)</li>
+          <li><strong>Claude (Anthropic)</strong> (<code>api.anthropic.com</code>)</li>
+          <li><strong>Custom (OpenAI-compatible)</strong> — a server address you enter yourself (HTTPS only)</li>
+        </ul>
+        <p>
+          When you ask a question in online mode, the app finds the matching
+          passages in your documents on your iPhone. Before the first question
+          to each service, the app asks for your permission: “Your question and
+          the matching parts of your documents will be sent to [service] …”.
+          If you allow it, your question and those matching passages are sent
+          <strong>directly from your iPhone to that service</strong>, together
+          with your API key, so it can write the answer. Nothing is routed
+          through the developer. If you don’t allow it, nothing is sent.
+        </p>
+        <p>
+          If you use “Load model list”, the app contacts the selected service
+          with your API key to fetch the list of available models.
+        </p>
+        <p>
+          The AI provider processes what it receives under its own privacy
+          policy and terms. Please review the policy of the provider you
+          choose. The developer does not receive, store or have access to your
+          questions, passages, answers or keys.
+        </p>
+
+        <h2>Offline mode (“On this iPhone”)</h2>
+        <p>
+          In offline mode, answers are written by a local AI model on your
+          iPhone, so your questions and document passages are not sent
+          anywhere. To use it, you can download the
+          <strong>Gemma 4 E2B</strong> model (Q4_K_M GGUF format, about
+          3.1&nbsp;GB, Apache 2.0 license) once from
+          <strong>huggingface.co</strong> (the
+          <code>unsloth/gemma-4-E2B-it-GGUF</code> repository). The download
+          happens only when you confirm it, uses Wi-Fi only, and is checked
+          against a known checksum. As with any download, Hugging Face
+          receives standard connection information such as your IP address,
+          under its own privacy policy. The download does not include your
+          documents, questions or any identifier from the app. The downloaded
+          model is stored on your iPhone and excluded from backups.
+        </p>
+
+        <h2>What we do not do</h2>
+        <ul>
+          <li>We do not operate any server that receives your data</li>
+          <li>We do not require or create user accounts</li>
+          <li>We do not use analytics or crash-reporting SDKs</li>
+          <li>We do not show advertising</li>
+          <li>We do not track you across apps or websites (the app’s privacy manifest declares no tracking)</li>
+          <li>We do not sell or share personal information</li>
+        </ul>
+
+        <h2>Deleting your data</h2>
+        <ul>
+          <li>
+            <strong>Documents:</strong> open the <strong>Documents</strong> tab
+            and swipe left on a document to delete it.
+          </li>
+          <li>
+            <strong>API keys:</strong> open <strong>Settings</strong>, choose
+            the provider, and tap <strong>Remove key</strong>. Each provider
+            (and custom server) keeps its own key, so remove each one you
+            saved.
+          </li>
+          <li>
+            <strong>Offline model:</strong> open <strong>Settings</strong>,
+            choose <strong>On this iPhone</strong>, and tap
+            <strong>Delete model</strong>.
+          </li>
+          <li>
+            <strong>All app data:</strong> delete the Burmese RAG app from your
+            iPhone to remove its documents, settings and downloaded model.
+          </li>
+        </ul>
+
+        <h2>This website</h2>
+        <p>
+          These pages are a static site. They do not use analytics cookies or
+          advertising trackers. Your browser may still send ordinary request
+          data (such as IP address) to the hosting provider when you load a
+          page, as with any website.
+        </p>
+
+        <h2>Children</h2>
+        <p>
+          Burmese RAG does not collect personal information from anyone,
+          including children.
+        </p>
+
+        <h2>Changes</h2>
+        <p>
+          If this policy changes, the updated date at the top of this page will
+          change.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Questions about privacy:
+          <a href="mailto:aungthuhein.ath05@gmail.com">aungthuhein.ath05@gmail.com</a>
+        </p>
+      </main>
+      <footer class="site">
+        <a href="/burmese-rag">Burmese RAG</a> ·
+        <a href="/burmese-rag/privacy">Privacy Policy</a> ·
+        <a href="/burmese-rag/support">Support</a> ·
+        Contact:
+        <a href="mailto:aungthuhein.ath05@gmail.com">aungthuhein.ath05@gmail.com</a>
+      </footer>
+    </div>
+  </body>
+</html>

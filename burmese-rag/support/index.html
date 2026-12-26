@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#025f56" />
+    <title>Support · Burmese RAG</title>
+    <meta name="description" content="Support and FAQ for Burmese RAG, an iPhone app for asking questions about Burmese documents." />
+    <link rel="stylesheet" href="/burmese-rag/style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site">
+        <a class="brand" href="/burmese-rag"><span class="mark" aria-hidden="true"></span>Burmese RAG</a>
+        <nav>
+          <a href="/burmese-rag">Home</a>
+          <a href="/burmese-rag/privacy">Privacy Policy</a>
+          <a href="/burmese-rag/support" aria-current="page">Support</a>
+        </nav>
+      </header>
+      <main>
+        <h1>Support</h1>
+        <p class="lede">
+          Burmese RAG lets you ask questions about your Burmese documents on
+          your iPhone, offline with a downloaded model or online with your own
+          AI API key.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Email
+          <a href="mailto:aungthuhein.ath05@gmail.com">aungthuhein.ath05@gmail.com</a>
+          for help. Please include your iPhone model, iOS version, and a short
+          description of the problem.
+        </p>
+
+        <h2>Getting started</h2>
+        <ol>
+          <li>Open the <strong>Documents</strong> tab and tap <strong>Try a sample</strong>, or tap <strong>+</strong> to add your own file.</li>
+          <li>Open <strong>Settings</strong> and choose how answers are written: <strong>On this iPhone</strong> (offline, no API key) or <strong>Online (API key)</strong>.</li>
+          <li>Open the <strong>Ask</strong> tab, type a question in Burmese or English, and tap Send. Open <strong>Sources</strong> under an answer to see the passages it used.</li>
+        </ol>
+
+        <h2>Importing documents and trying a sample</h2>
+        <p>
+          Tap <strong>+</strong> in the Documents tab to import a PDF, text
+          (.txt), Markdown (.md) or web page (.html) file from the Files app.
+          If you don’t have a document handy, tap <strong>Try a sample</strong>
+          to add a short Burmese sample text.
+        </p>
+        <p>
+          PDFs need a text layer. Scanned PDFs (images of pages) and DOCX files
+          are not supported yet; the app shows “Scanned pages are not supported
+          yet.” for files with no readable text. Zawgyi-encoded text is
+          detected and converted to Unicode automatically.
+        </p>
+
+        <h2>Offline vs. online mode</h2>
+        <ul>
+          <li>
+            <strong>On this iPhone (offline):</strong> answers are written on
+            your iPhone by the Gemma 4 E2B model. You don’t need an API key or
+            an account, and your questions and documents never leave your
+            iPhone. In Settings, choose <strong>On this iPhone</strong>, tap
+            <strong>Download Gemma 4 E2B (3.1 GB)</strong> and confirm
+            <strong>Download on Wi-Fi</strong>. The download is about
+            3.1&nbsp;GB, needs Wi-Fi and about 3.6&nbsp;GB of free space, and
+            continues if you leave the app. Offline answers are slower and can
+            be wrong. Older iPhones with less memory may not be able to run the
+            model; the app shows a note if so.
+          </li>
+          <li>
+            <strong>Online (API key):</strong> answers are written by an AI
+            service you choose, using your own API key. Your question and the
+            matching passages from your documents are sent directly to that
+            service, after you allow it the first time for each service. Your
+            provider may charge you for each question.
+          </li>
+        </ul>
+
+        <h2>Setting up an API key</h2>
+        <ol>
+          <li>In <strong>Settings</strong>, choose <strong>Online (API key)</strong>.</li>
+          <li>Pick a <strong>Provider</strong>: OpenAI, Google Gemini, OpenRouter, Claude (Anthropic), or Custom (OpenAI-compatible). For Custom, enter the server address starting with <code>https://</code>.</li>
+          <li>Paste your API key and tap <strong>Save key</strong>. The key is stored in the iPhone Keychain.</li>
+          <li>Type a model name, or tap <strong>Load model list</strong> and choose one.</li>
+          <li>Ask a question. The first time, the app asks whether it may send your question and the matching passages to that service.</li>
+        </ol>
+        <p>
+          If you see “The API key was rejected”, check that the key belongs to
+          the selected provider. “Rate limit or quota reached” means your
+          provider account needs more quota or time.
+        </p>
+
+        <h2>Deleting your data</h2>
+        <ul>
+          <li><strong>Documents:</strong> in the Documents tab, swipe left on a document to delete it.</li>
+          <li><strong>API key:</strong> in Settings, select the provider and tap <strong>Remove key</strong>.</li>
+          <li><strong>Offline model:</strong> in Settings, choose <strong>On this iPhone</strong> and tap <strong>Delete model</strong> to free about 3.1&nbsp;GB.</li>
+          <li><strong>Everything:</strong> delete the Burmese RAG app from your iPhone.</li>
+        </ul>
+
+        <h2>Privacy</h2>
+        <p>
+          Read the <a href="/burmese-rag/privacy">Privacy Policy</a>. Your documents stay
+          on your iPhone, and Burmese RAG has no accounts, analytics, ads or
+          tracking.
+        </p>
+      </main>
+      <footer class="site">
+        <a href="/burmese-rag">Burmese RAG</a> ·
+        <a href="/burmese-rag/privacy">Privacy Policy</a> ·
+        <a href="/burmese-rag/support">Support</a> ·
+        Contact:
+        <a href="mailto:aungthuhein.ath05@gmail.com">aungthuhein.ath05@gmail.com</a>
+      </footer>
+    </div>
+  </body>
+</html>
